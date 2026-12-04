@@ -1,0 +1,15 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: spring-ai-hub
+
+openai:
+  api-key: ollama
+  base-url: http://localhost:11434/v1
+  model: qwen3:8b
+
+logging:
+  level:
+    com.ashwin.springaihub: INFO
