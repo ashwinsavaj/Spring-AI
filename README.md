@@ -189,7 +189,8 @@ curl --request POST \
 
 The screenshot below shows a successful request to the Spring Boot endpoint using the local `qwen3:8b` model through Ollama. Postman received **HTTP 200 OK**. The displayed `50.38 s` is the duration of this captured test run; actual response times depend on the machine and prompt.
 
-![Successful Postman request to Spring AI Hub](docs/images/postman-chat-success.png)
+![Successful Postman request to Spring AI Hub](docs/images/postman-chat-success.png)<img width="887" height="451" alt="image" src="https://github.com/user-attachments/assets/387ede71-1745-44f6-8b93-b77408230787" />
+
 
 ## Validation and error responses
 
